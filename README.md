@@ -103,8 +103,8 @@ EnergyShift/
 │       └── Analytical_Questions/
 │
 ├── 02_Database/
-│   ├── SQL_Scripts/
-│   └── Database_Design/
+├── EnergySystemDB.sql
+└── Database_Design/
 │
 ├── 03_UI_UX_Design/
 │
