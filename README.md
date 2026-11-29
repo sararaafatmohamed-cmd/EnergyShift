@@ -66,16 +66,6 @@ The project brings together database development, data preprocessing, analytical
 
 ---
 
-## 🗄️ Database Design
-
-The EnergyShift database was designed using SQL Server to organize and prepare global energy datasets for analysis.
-
-### Entity Relationship Diagram (ERD)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/02_Database/Database_Design/1_ERD_logo_v3.png" width="100%" alt="EnergyShift ERD"/>
-</p>
-
 
 ## 🗄️ Database Design
 
