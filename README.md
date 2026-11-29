@@ -1,3 +1,4 @@
+
 # ⚡ EnergyShift
 ## Changing the Global Energy System
 
@@ -5,9 +6,16 @@
 
 **DEPI Graduation Project**
 
+<p align="center">
+  <img src="06_Presentation/Project_Infographic.png"
+       alt="EnergyShift Project Infographic"
+       width="100%">
+</p>
+
 ---
 
 ## 🌍 About the Project
+
 
 **EnergyShift** is a Data Analytics graduation project developed as part of the **Digital Egypt Pioneers Initiative (DEPI)**.
 
