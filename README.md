@@ -5,12 +5,9 @@
 
 **DEPI Graduation Project**
 
-<p align="center">
-  <img src="06_Final_Deliverables/Project_Infographic.png"
-       alt="EnergyShift - Changing the Global Energy System"
-       width="100%">
-</p>
-
+<img src="06_Final_Deliverables/Project_Infographic.png"
+     alt="EnergyShift - Changing the Global Energy System"
+     width="100%">
 ---
 
 ## 🌍 About the Project
