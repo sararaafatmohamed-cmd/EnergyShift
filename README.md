@@ -14,12 +14,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/SQL%20Server-Database-red?style=flat-square&logo=microsoftsqlserver"/>
-  <img src="https://img.shields.io/badge/Python-Data%20Preprocessing-blue?style=flat-square&logo=python"/>
   <img src="https://img.shields.io/badge/Power%20BI-Data%20Visualization-yellow?style=flat-square&logo=powerbi"/>
   <img src="https://img.shields.io/badge/DAX-Analytics-orange?style=flat-square"/>
-  <img src="https://img.shields.io/badge/GitHub-Collaboration-black?style=flat-square&logo=github"/>
 </p>
-
 ---
 
 ## 📌 Table of Contents
