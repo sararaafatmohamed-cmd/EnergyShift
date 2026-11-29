@@ -5,7 +5,7 @@
 
 **DEPI Graduation Project**
 
-![EnergyShift Project Infographic](./06_Final_Deliverables/Project_Infographic.png)
+![EnergyShift Project Infographic](./05_Final_Deliverables/Project_Infographic.png)
 ---
 
 ## 🌍 About the Project
