@@ -1,4 +1,3 @@
-
 # ⚡ EnergyShift
 ## Changing the Global Energy System
 
@@ -7,15 +6,14 @@
 **DEPI Graduation Project**
 
 <p align="center">
-  <img src="06_Presentation/Project_Infographic.png"
-       alt="EnergyShift Project Infographic"
+  <img src="06_Final_Deliverables/Project_Infographic.png"
+       alt="EnergyShift - Changing the Global Energy System"
        width="100%">
 </p>
 
 ---
 
 ## 🌍 About the Project
-
 
 **EnergyShift** is a Data Analytics graduation project developed as part of the **Digital Egypt Pioneers Initiative (DEPI)**.
 
@@ -103,48 +101,51 @@ EnergyShift/
 ├── LICENSE
 ├── .gitignore
 │
-├── 01_Project_Overview/
-│   ├── Project_Proposal.pdf
-│   ├── Stakeholder_Analysis.pdf
-│   └── Project_Planning.pdf
+├── 01_Project_Management/
+│   ├── Project_Planning.pdf
+│   └── Stakeholder_Analysis/
+│       ├── Stakeholder_Analysis.pdf
+│       └── Analytical_Questions/
 │
 ├── 02_Database/
 │   ├── SQL_Scripts/
-│   ├── Database_Architecture/
-│   └── Data_Dictionary/
+│   └── Database_Design/
 │
-├── 03_Data_Preprocessing/
+├── 03_UI_UX_Design/
+│
+├── 04_Data_Preprocessing/
 │   └── Data_Preprocessing.ipynb
 │
-├── 04_PowerBI_Dashboards/
+├── 05_PowerBI_Dashboard/
 │   ├── EnergyShift.pbix
 │   ├── Dashboard_Screenshots/
-│   └── DAX_Measures/
+│   └── DAX_Measures_Documentation/
 │
-├── 05_Documentation/
-│   ├── Analytical_Questions/
-│   ├── DAX_Measures_Report/
-│   └── Final_Report.pdf
-│
-├── 06_Presentation/
-│   ├── Presentation.pdf
-│   └── Project_Infographic.png
-│
-└── 07_Project_Demonstration/
-    └── Video_Link.md
+└── 06_Final_Deliverables/
+    ├── Presentation.pdf
+    ├── Final_Report.pdf
+    ├── Project_Infographic.png
+    └── Video_Demonstration/
+        └── Video_Link.md
 ```
 
-## 📂 Repository Contents
+## 📦 Project Deliverables
 
-| Folder | Description |
-|---|---|
-| `01_Project_Overview` | Project proposal, stakeholder analysis, and planning documents. |
-| `02_Database` | SQL scripts, database architecture, and data dictionary. |
-| `03_Data_Preprocessing` | Python notebook for data preprocessing. |
-| `04_PowerBI_Dashboards` | Power BI report, dashboard screenshots, and DAX measures. |
-| `05_Documentation` | Analytical questions, DAX documentation, and final report. |
-| `06_Presentation` | Final presentation and project infographic. |
-| `07_Project_Demonstration` | Project demonstration video link. |
+The repository contains the following project deliverables:
+
+| # | Deliverable | Description |
+|---|---|---|
+| 01 | SQL Scripts | Database creation, data cleaning, and transformation scripts. |
+| 02 | Database Design | Database architecture, schema design, and data relationships. |
+| 03 | UI/UX Design | User interface and dashboard design concepts. |
+| 04 | Power BI Dashboard | Interactive dashboards covering six global energy topics. |
+| 05 | Project Planning | Project scope, planning, and execution documentation. |
+| 06 | Stakeholder Analysis & Analytical Questions | Stakeholder identification and analytical questions guiding the project. |
+| 07 | Presentation PDF | Final project presentation. |
+| 08 | Video Demonstration | Video demonstrating the project and its main components. |
+| 09 | Final Report | Comprehensive documentation of the project and its findings. |
+| 10 | DAX Measures Documentation | Documentation of the DAX measures used in the Power BI dashboards. |
+| 11 | Data Preprocessing Notebook | Python notebook documenting data preprocessing steps. |
 
 ## 🎓 Program Information
 
