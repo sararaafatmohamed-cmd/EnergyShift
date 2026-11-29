@@ -1,7 +1,7 @@
 # ⚡ EnergyShift | Changing the Global Energy System
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/05_Final_Deliverables/Project_Infographic.png" width="100%" alt="EnergyShift Project Infographic"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/05_Final_Deliverables/Project_Infographic.png?raw=true" width="100%" alt="EnergyShift Project Infographic"/>
 </p>
 
 <h3 align="center">🌍 Exploring the Future of Global Energy Through Data</h3>
@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/Power%20BI-Data%20Visualization-yellow?style=flat-square&logo=powerbi"/>
   <img src="https://img.shields.io/badge/DAX-Analytics-orange?style=flat-square"/>
 </p>
+
 ---
 
 ## 📌 Table of Contents
@@ -62,7 +63,6 @@ The project brings together database development, data preprocessing, analytical
 | Power BI | Interactive dashboards and data visualization |
 | DAX | Analytical calculations and performance measures |
 | Excel | Data inspection and preliminary analysis |
-| GitHub | Version control and team collaboration |
 
 ---
 
@@ -75,18 +75,18 @@ The database design includes the Entity Relationship Diagram (ERD) and Schema Li
 ### Entity Relationship Diagram (ERD)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/02_Database/Database_Design/1_ERD_logo_v3.png" width="100%" alt="EnergyShift ERD"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/02_Database/Database_Design/1_ERD_logo_v3.png?raw=true" width="100%" alt="EnergyShift Entity Relationship Diagram"/>
 </p>
 
 ### Database Schema & Lineage
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/02_Database/Database_Design/2_Schema_Lineage_logo_v3.png" width="100%" alt="EnergyShift Database Schema Lineage"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/02_Database/Database_Design/2_Schema_Lineage_logo_v3.png?raw=true" width="100%" alt="EnergyShift Database Schema Lineage"/>
 </p>
 
-**Database Script:** [`EnergySystemDB.sql`](02_Database/EnergySystemDB.sql)
+**Database Script:** [EnergySystemDB.sql](02_Database/EnergySystemDB.sql)
 
-**Data Preprocessing Documentation:** [`Energy_Shift_Data_Preprocessing_Notebook.pdf`](02_Database/)
+**Data Preprocessing Documentation:** [Energy_Shift_Data_Preprocessing_Notebook.pdf](02_Database/)
 
 ---
 
@@ -101,7 +101,7 @@ All dashboards are developed within one Power BI project, with an additional Dri
 An overview of global energy trends, providing a broader understanding of the worldwide energy landscape.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/03_UI_UX_Design/01_Global_Energy_Overview.png" width="100%" alt="Global Energy Overview Dashboard"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/03_UI_UX_Design/01_Global_Energy_Overview.png?raw=true" width="100%" alt="Global Energy Overview Dashboard"/>
 </p>
 
 ### 02. Energy Transition
@@ -109,7 +109,7 @@ An overview of global energy trends, providing a broader understanding of the wo
 Explores global energy production and consumption, renewable energy growth, and the transition toward cleaner energy sources.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/03_UI_UX_Design/02_Energy_Transition.png" width="100%" alt="Energy Transition Dashboard"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/03_UI_UX_Design/02_Energy_Transition.png?raw=true" width="100%" alt="Energy Transition Dashboard"/>
 </p>
 
 ### 03. Energy Security
@@ -117,7 +117,7 @@ Explores global energy production and consumption, renewable energy growth, and 
 Examines global energy dependency, imports, reserves, and the challenges affecting energy security.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/03_UI_UX_Design/03_Energy_Security.png" width="100%" alt="Energy Security Dashboard"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/03_UI_UX_Design/03_Energy_Security.png?raw=true" width="100%" alt="Energy Security Dashboard"/>
 </p>
 
 ### 04. Carbon Emissions & Decarbonization
@@ -125,7 +125,7 @@ Examines global energy dependency, imports, reserves, and the challenges affecti
 Analyzes global carbon emissions and decarbonization trends, highlighting the environmental impact of energy systems.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/03_UI_UX_Design/04_Carbon_Emissions.png" width="100%" alt="Carbon Emissions Dashboard"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/03_UI_UX_Design/04_Carbon_Emissions.png?raw=true" width="100%" alt="Carbon Emissions Dashboard"/>
 </p>
 
 ### 05. Critical Minerals & Commodity Markets
@@ -133,7 +133,7 @@ Analyzes global carbon emissions and decarbonization trends, highlighting the en
 Explores critical mineral production and market prices, emphasizing their importance in supporting the global energy transition.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/03_UI_UX_Design/05_Critical_Minerals.png" width="100%" alt="Critical Minerals Dashboard"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/03_UI_UX_Design/05_Critical_Minerals.png?raw=true" width="100%" alt="Critical Minerals Dashboard"/>
 </p>
 
 ### 06. Energy Storage & Battery Systems
@@ -141,7 +141,7 @@ Explores critical mineral production and market prices, emphasizing their import
 Investigates Battery Energy Storage Systems (BESS) and their role in supporting renewable energy integration and future energy demands.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/03_UI_UX_Design/06_Energy_Storage.png" width="100%" alt="Energy Storage Dashboard"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/03_UI_UX_Design/06_Energy_Storage.png?raw=true" width="100%" alt="Energy Storage Dashboard"/>
 </p>
 
 ### 🔎 Interactive Drill-Through
@@ -149,13 +149,13 @@ Investigates Battery Energy Storage Systems (BESS) and their role in supporting 
 An additional Drill-Through page enables users to explore more detailed information and navigate from summary-level insights to deeper analytical views.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sararaafatmohamed/EnergyShift/main/03_UI_UX_Design/07_Drill_Through.png" width="100%" alt="EnergyShift Drill Through Page"/>
+  <img src="https://github.com/sararaafatmohamed/EnergyShift/blob/main/03_UI_UX_Design/07_Drill_Through.png?raw=true" width="100%" alt="EnergyShift Drill Through Page"/>
 </p>
 
 ### 📥 Explore the Power BI Project
 
-- **Power BI File:** [`EnergyShift.pbix`](04_PowerBI_Dashboard/EnergyShift.pbix)
-- **DAX Documentation:** [`EnergyShift_DAX_Measures_Documentation.pdf`](04_PowerBI_Dashboard/EnergyShift_DAX_Measures_Documentation.pdf)
+- [EnergyShift.pbix](04_PowerBI_Dashboard/EnergyShift.pbix)
+- [DAX Measures Documentation](04_PowerBI_Dashboard/EnergyShift_DAX_Measures_Documentation.pdf)
 
 ---
 
@@ -163,35 +163,74 @@ An additional Drill-Through page enables users to explore more detailed informat
 
 This project was developed collaboratively by a team of six Junior Data Analysts.
 
-| Team Member | Responsibilities |
-|---|---|
-| **Sara Raafat** – Team Leader | Team leadership, SQL data cleaning, SQL schema design, Energy Transition Dashboard, and presentation design. |
-| **Seif Eldeen Ahmed** | SQL data cleaning, SQL schema design, Critical Minerals Dashboard, dashboard development, and presentation design. |
-| **Nourhan Mohamed** | Global Energy Overview Dashboard, Stakeholder Analysis, Analytical Questions, and DAX Measures Documentation. |
-| **Mohamed Sayed** | Energy Security Dashboard and Project Planning Documentation. |
-| **Mariam Khaled** | Carbon Emissions & Decarbonization Dashboard and Final Report Documentation. |
-| **Mohamed Magdy** | Energy Storage & Battery Systems Dashboard and Project Demonstration Video. |
+### Sara Raafat
 
-**Instructor:** Mohamed Ahmed Saad
+**Team Leader**
+
+- Team leadership and coordination.
+- SQL data cleaning.
+- SQL schema design.
+- Energy Transition Dashboard development.
+- Presentation design.
+
+### Seif Eldeen Ahmed
+
+- SQL data cleaning.
+- SQL schema design.
+- Critical Minerals & Commodity Markets Dashboard.
+- Dashboard development.
+- Presentation design.
+
+### Nourhan Mohamed
+
+- Global Energy Overview Dashboard.
+- Stakeholder Analysis.
+- Analytical Questions Development.
+- DAX Measures Documentation.
+
+### Mohamed Sayed
+
+- Energy Security Dashboard.
+- Dashboard development.
+- Project Planning Documentation.
+
+### Mariam Khaled
+
+- Carbon Emissions & Decarbonization Dashboard.
+- Dashboard development.
+- Final Report Documentation.
+
+### Mohamed Magdy
+
+- Energy Storage & Battery Systems Dashboard.
+- Dashboard development.
+- Project Demonstration Video.
+
+### 👨‍🏫 Project Instructor
+
+**Eng. Mohamed Ahmed Saad**
 
 ---
 
 ## 📦 Project Deliverables
 
-The repository includes the following key project deliverables:
+The project includes 13 main deliverables covering database development, data analysis, visualization, and project documentation.
 
 | # | Deliverable | Description |
 |---|---|---|
-| 01 | SQL Database Script | Database creation, cleaning, and transformation. |
+| 01 | SQL Database Script | Database creation, data cleaning, and transformation. |
 | 02 | Database Design | ERD and database schema lineage. |
-| 03 | Data Preprocessing Documentation | Python preprocessing notebook documentation. |
+| 03 | Data Preprocessing Documentation | Python preprocessing notebook documentation in PDF format. |
 | 04 | Stakeholder Analysis Report | Stakeholder identification and analysis. |
-| 05 | Analytical Questions | Questions guiding the analytical investigation. |
-| 06 | UI/UX Design | Six dashboard designs and Drill-Through screenshot. |
-| 07 | Power BI Dashboard | Six interactive dashboards and Drill-Through functionality. |
-| 08 | DAX Measures Documentation | Documentation of analytical DAX measures. |
-| 09 | Project Presentation | Final graduation project presentation. |
-| 10 | Project Infographic | Visual summary of EnergyShift. |
+| 05 | Project Planning | Project scope, objectives, methodology, and execution plan. |
+| 06 | Analytical Questions | Questions guiding the analytical investigation. |
+| 07 | UI/UX Design | Six dashboard designs and Drill-Through screenshot. |
+| 08 | Power BI Dashboard | Six interactive dashboards and Drill-Through functionality. |
+| 09 | DAX Measures Documentation | Documentation of analytical DAX measures. |
+| 10 | Project Presentation | Final graduation project presentation. |
+| 11 | Video Demonstration | Demonstration of the project and its main components. |
+| 12 | Final Project Report | Comprehensive documentation of the project and its findings. |
+| 13 | Project Infographic | Visual summary of EnergyShift. |
 
 ---
 
@@ -201,16 +240,15 @@ The repository includes the following key project deliverables:
 EnergyShift/
 │
 ├── README.md
-├── LICENSE
-├── .gitignore
 │
 ├── 01_Project_Overview/
 │   ├── EnergyShift Stakeholder Analysis Report.pdf
-│   └── EnergyShift analysis questions.pdf
+│   ├── EnergyShift analysis questions.pdf
+│   └── EnergyShift Project Planning.pdf
 │
 ├── 02_Database/
 │   ├── EnergySystemDB.sql
-│   ├── Energy_Shift_Data_Preprocessing_Notebook .pdf
+│   ├── Energy_Shift_Data_Preprocessing_Notebook.pdf
 │   └── Database_Design/
 │       ├── 1_ERD_logo_v3.png
 │       └── 2_Schema_Lineage_logo_v3.png
@@ -230,7 +268,10 @@ EnergyShift/
 │
 └── 05_Final_Deliverables/
     ├── Energy Shift Presentation.pdf
-    └── Project_Infographic.png
+    ├── Final_Report.pdf
+    ├── Project_Infographic.png
+    └── Video_Demonstration/
+        └── Video_Link.md
 ```
 
 ---
@@ -242,7 +283,7 @@ EnergyShift/
 | Program | Digital Egypt Pioneers Initiative (DEPI) |
 | Track | Junior Data Analyst – Data Analytics |
 | Project Type | Graduation Project |
-| Instructor | Mohamed Ahmed Saad |
+| Project Instructor | Eng. Mohamed Ahmed Saad |
 | Team Size | 6 Members |
 
 ---
@@ -253,4 +294,5 @@ EnergyShift/
 </p>
 
 <p align="center">
-  <i>Energy
+  <i>EnergyShift – Changing the Global Energy System</i>
+</p>
