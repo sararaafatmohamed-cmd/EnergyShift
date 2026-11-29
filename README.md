@@ -1,85 +1,150 @@
-# EnergyShift
-## The Changing Global Energy System
+# ⚡ EnergyShift
+## Changing the Global Energy System
 
-### 1. Project Name
-**The Changing Global Energy System: Energy Transition, Energy Security & Critical Minerals**
+**Data Analytics | SQL | Python | Power BI**
 
-### 2. Project Idea
-This graduation project aims to analyze the changing global energy system by exploring the relationships between renewable energy growth, fossil fuel dependency, energy security, critical minerals, energy storage, and electricity demand.
+**DEPI Graduation Project**
 
-Using seven interactive Power BI dashboards, the project will investigate whether renewable energy expansion is associated with reduced fossil fuel dependence, compare energy security across countries, and examine how critical mineral production concentration and commodity price fluctuations may influence the global energy transition.
+---
 
-The project focuses on discovering meaningful patterns, relationships, and differences through data analysis rather than simply reporting trends or presenting assumptions.
+## 🌍 About the Project
 
-**Main Topics:**
-- Global Energy Overview
-- Global Energy Transition
-- Energy Security
-- Critical Minerals
+**EnergyShift** is a Data Analytics graduation project developed as part of the **Digital Egypt Pioneers Initiative (DEPI)**.
 
-### 3. Team Members
-The project is being developed by a team of six members.
+The project explores the global energy system through data analysis, focusing on energy production and consumption, the transition toward renewable energy, energy security, carbon emissions, critical minerals, and emerging energy technologies.
 
-1. Team Member 1 — Sara Raafat Mohamed
-2. Team Member 2 — Seif Eldeen Ahmed 
-3. Team Member 3 — Nourhan Mohamed 
-4. Team Member 4 — Mariam Khaled 
-5. Team Member 5 — Mohamed Magdy
-6. Team Member 6 — Mohamed Sayed
+By leveraging SQL, Python, and Power BI, EnergyShift transforms complex global energy datasets into meaningful insights and interactive visualizations that help uncover trends, challenges, and opportunities shaping the future of energy worldwide.
 
-### 4. Work Plan
-The project will follow these main phases:
+## 🎯 Project Objectives
 
-1. **Research and Data Collection:** Identify reliable data sources and collect relevant global energy, economic, and mineral data.
-2. **Data Preparation:** Clean, transform, and validate the datasets using suitable data preparation tools.
-3. **Exploratory Data Analysis:** Investigate trends, comparisons, and relationships across countries and over time.
-4. **Data Modeling:** Build an appropriate data model for analysis and reporting in Power BI.
-5. **Dashboard Development:** Design and develop seven interactive dashboards covering the project's main topics.
-6. **Insights and Validation:** Interpret findings, validate comparisons, and document evidence-based insights.
-7. **Finalization and Presentation:** Complete project documentation, prepare the final presentation, and organize project deliverables.
+- Analyze global energy production and consumption patterns.
+- Explore the transition from fossil fuels to renewable energy sources.
+- Evaluate global energy security and energy import dependency.
+- Examine carbon emissions and decarbonization trends.
+- Investigate critical minerals and their role in the global energy transition.
+- Explore battery energy storage systems and emerging energy demands.
+- Develop interactive dashboards to communicate analytical findings and insights.
 
-### 5. Roles & Responsibilities
-Team responsibilities will be finalized based on the agreed division of work.
+## 🛠️ Technologies & Tools
 
-- **Research and Data Collection:** Identify sources and gather relevant datasets.
-- **Data Cleaning and Preparation:** Prepare datasets for reliable analysis.
-- **Data Analysis:** Explore trends, relationships, and country-level comparisons.
-- **Data Modeling and DAX:** Develop the analytical model and measures in Power BI.
-- **Dashboard Design and Development:** Create interactive visualizations and reports.
-- **Documentation and Presentation:** Document methodology, findings, and final project outcomes.
+| Technology | Purpose |
+|---|---|
+| SQL Server | Database design, data cleaning, and transformation |
+| Python | Data preprocessing and analysis |
+| Power BI | Interactive dashboards and data visualization |
+| DAX | Analytical calculations and performance measures |
+| Excel | Data inspection and preliminary analysis |
+| GitHub | Version control and project collaboration |
 
-Specific responsibilities will be assigned to individual team members as the project progresses.
+## 📊 Project Dashboards
 
-### 6. Key Performance Indicators (KPIs)
-The final KPIs will depend on data availability and the analytical requirements of each dashboard. Candidate indicators include:
+The project consists of six analytical dashboards, each focusing on a different aspect of the global energy system.
 
-- Renewable Energy Share (%)
-- Fossil Fuel Share (%)
-- Renewable Energy Growth Rate (%)
-- Energy Consumption per Capita
-- Energy Import Dependency (%)
-- Energy Production and Consumption
-- Critical Mineral Production by Country
-- Critical Mineral Price Trends
-- Energy Storage Capacity
-- Electricity Demand Growth (%)
+1. **Global Energy Overview** – An overview of global energy trends and the overall energy landscape.
+2. **Energy Transition** – Analysis of energy production, consumption, and the shift toward cleaner energy sources.
+3. **Energy Security** – Examination of energy dependency, imports, and global energy security.
+4. **Carbon Emissions & Decarbonization** – Analysis of carbon emissions and decarbonization trends.
+5. **Critical Minerals & Commodity Markets** – Exploration of critical mineral production, prices, and their importance to energy technologies.
+6. **Energy Storage & Battery Systems** – Analysis of battery energy storage systems and their role in supporting the energy transition.
 
-These indicators will be reviewed and refined during the data preparation and analysis phases.
+## 👥 Team Members & Responsibilities
 
-### 7. Instructor
-**Mohamed Ahmed** To be confirmed.
+### Sara Raafat
+- Team Leadership & Coordination
+- SQL Data Cleaning
+- SQL Schema Design
+- Energy Transition Dashboard
+- Presentation Design
 
-### 8. Project Files
-The project is currently under development. Final deliverables will be added when they are ready.
+### Nourhan Mohamed
+- Global Energy Overview Dashboard
+- Stakeholder Analysis
+- Analytical Questions Development
+- DAX Measures Documentation Report
 
-Planned deliverables include:
+### Seif Eldeen Ahmed
+- SQL Data Cleaning
+- Critical Minerals & Commodity Markets Dashboard
+- Data Preprocessing Notebook
+- Dashboard Development
+- Presentation Design
 
-- Power BI dashboard files (`.pbix`)
-- Dashboard screenshots or exported reports
-- Prepared datasets and supporting data sources, where permitted
-- Project documentation and analytical findings
-- Final presentation, if required
+### Mohamed Magdy
+- Energy Storage & Battery Systems Dashboard
+- Dashboard Development
+- Project Demonstration Video
 
-**Status:** In Progress
+### Mariam Khaled
+- Carbon Emissions & Decarbonization Dashboard
+- Dashboard Development
+- Final Report Documentation
 
-More project files and updates will be added to this repository as development continues.
+### Mohamed Sayed
+- Energy Security Dashboard
+- Dashboard Development
+- Project Planning Documentation
+
+**Instructor:** Mohamed Ahmed Saad
+
+## 📁 Repository Structure
+
+```text
+EnergyShift/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── 01_Project_Overview/
+│   ├── Project_Proposal.pdf
+│   ├── Stakeholder_Analysis.pdf
+│   └── Project_Planning.pdf
+│
+├── 02_Database/
+│   ├── SQL_Scripts/
+│   ├── Database_Architecture/
+│   └── Data_Dictionary/
+│
+├── 03_Data_Preprocessing/
+│   └── Data_Preprocessing.ipynb
+│
+├── 04_PowerBI_Dashboards/
+│   ├── EnergyShift.pbix
+│   ├── Dashboard_Screenshots/
+│   └── DAX_Measures/
+│
+├── 05_Documentation/
+│   ├── Analytical_Questions/
+│   ├── DAX_Measures_Report/
+│   └── Final_Report.pdf
+│
+├── 06_Presentation/
+│   ├── Presentation.pdf
+│   └── Project_Infographic.png
+│
+└── 07_Project_Demonstration/
+    └── Video_Link.md
+```
+
+## 📂 Repository Contents
+
+| Folder | Description |
+|---|---|
+| `01_Project_Overview` | Project proposal, stakeholder analysis, and planning documents. |
+| `02_Database` | SQL scripts, database architecture, and data dictionary. |
+| `03_Data_Preprocessing` | Python notebook for data preprocessing. |
+| `04_PowerBI_Dashboards` | Power BI report, dashboard screenshots, and DAX measures. |
+| `05_Documentation` | Analytical questions, DAX documentation, and final report. |
+| `06_Presentation` | Final presentation and project infographic. |
+| `07_Project_Demonstration` | Project demonstration video link. |
+
+## 🎓 Program Information
+
+**Program:** Digital Egypt Pioneers Initiative (DEPI)  
+**Track:** Junior Data Analyst – Data Analytics  
+**Project Type:** Graduation Project  
+**Instructor:** Mohamed Ahmed Saad
+
+---
+
+*Turning global energy data into meaningful insights for a sustainable future.* 🌍⚡
