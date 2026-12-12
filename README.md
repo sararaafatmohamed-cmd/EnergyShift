@@ -29,6 +29,7 @@
 - [📊 Dashboard Showcase](#-dashboard-showcase)
 - [👥 Team Members & Responsibilities](#-team-members--responsibilities)
 - [📦 Project Deliverables](#-project-deliverables)
+- [☁️ Complete Project Files – Google Drive](#️-complete-project-files--google-drive)
 - [📁 Repository Structure](#-repository-structure)
 - [🎓 Program Information](#-program-information)
 
@@ -40,7 +41,7 @@
 
 The project explores the global energy system through data analysis, focusing on energy production and consumption, the transition toward renewable energy, energy security, carbon emissions, critical minerals, and emerging energy technologies.
 
-Using **SQL Server, Python, and Power BI**, EnergyShift transforms complex global energy datasets into meaningful insights and interactive visualizations, helping uncover trends, challenges, and opportunities shaping the future of energy worldwide.
+Using **SQL Server and Power BI**, EnergyShift transforms complex global energy datasets into meaningful insights and interactive visualizations, helping uncover trends, challenges, and opportunities shaping the future of energy worldwide.
 
 The project brings together database development, data preprocessing, analytical exploration, and interactive storytelling through six interconnected analytical dashboards.
 
@@ -59,13 +60,11 @@ The project brings together database development, data preprocessing, analytical
 | Technology | Application |
 |---|---|
 | SQL Server | Database design, data cleaning, and transformation |
-| Python | Data preprocessing and analysis |
 | Power BI | Interactive dashboards and data visualization |
 | DAX | Analytical calculations and performance measures |
 | Excel | Data inspection and preliminary analysis |
 
 ---
-
 
 ## 🗄️ Database Design
 
@@ -172,14 +171,15 @@ This project was developed collaboratively by a team of six Junior Data Analysts
 - SQL data cleaning.
 - SQL schema design.
 - Energy Transition Dashboard development.
+- Drill-Through page development.
 - Presentation design.
 
 ### Seif Eldeen Ahmed
 
 - SQL data cleaning.
-- SQL schema design.
+- Data Preprocessing Documentation.
 - Critical Minerals & Commodity Markets Dashboard.
-- Dashboard development.
+- Drill-Through page development.
 - Presentation design.
 
 ### Nourhan Mohamed
@@ -221,7 +221,7 @@ The project includes 13 main deliverables covering database development, data an
 |---|---|---|
 | 01 | SQL Database Script | Database creation, data cleaning, and transformation. |
 | 02 | Database Design | ERD and database schema lineage. |
-| 03 | Data Preprocessing Documentation | Python preprocessing notebook documentation in PDF format. |
+| 03 | Data Preprocessing Documentation | Documentation of the data preprocessing steps in PDF format. |
 | 04 | Stakeholder Analysis Report | Stakeholder identification and analysis. |
 | 05 | Project Planning | Project scope, objectives, methodology, and execution plan. |
 | 06 | Analytical Questions | Questions guiding the analytical investigation. |
@@ -232,6 +232,14 @@ The project includes 13 main deliverables covering database development, data an
 | 11 | Video Demonstration | Demonstration of the project and its main components. |
 | 12 | Final Project Report | Comprehensive documentation of the project and its findings. |
 | 13 | Project Infographic | Visual summary of EnergyShift. |
+
+---
+
+## ☁️ Complete Project Files – Google Drive
+
+For access to the complete collection of EnergyShift project files, including all documentation, datasets, database scripts, dashboards, and final deliverables, check the link below.
+
+📂 [Explore All Project Files – Google Drive](06_EnergyShift_Drive.md)
 
 ---
 
@@ -267,12 +275,14 @@ EnergyShift/
 │   ├── EnergyShift.pbix
 │   └── EnergyShift_DAX_Measures_Documentation.pdf
 │
-└── 05_Final_Deliverables/
-    ├── Energy Shift Presentation.pdf
-    ├── Final_Report.pdf
-    ├── Project_Infographic.png
-    └── Video_Demonstration/
-        └── Video_Link.md
+├── 05_Final_Deliverables/
+│   ├── Energy Shift Presentation.pdf
+│   ├── Final_Report.pdf
+│   ├── Project_Infographic.png
+│   └── Video_Demonstration/
+│       └── Video_Link.md
+│
+└── 06_EnergyShift_Drive.md
 ```
 
 ---
